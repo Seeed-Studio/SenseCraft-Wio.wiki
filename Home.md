@@ -1,4 +1,4 @@
-Welcome to the SenseCraft wiki!
+Welcome to the SenseCraft wiki pages!
 
 The purpose of this page is to list the relevant wiki pages that can help you quickly get started with SenseCraft
 
